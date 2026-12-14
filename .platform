@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "GlobalTech"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ab72ffa4-a13f-4e2e-93ed-185b217a235d"
+  }
+}
